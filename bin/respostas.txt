@@ -1,0 +1,5 @@
+1- As classes filhas são os objetos reais a classe abstrata só existe pra servir de base pra elas
+2- A classe Pix já herda o valor de Pagamento criar de novo causa conflito e o cálculo sai errado
+3- O super valor envia o dado digitado para o atributo que está guardado na classe pai
+4- Sem esse método nas filhas o programa não compila ele funciona como uma obrigação
+5- Na hora que o objeto é instanciado o programa já sabe qual classe usar e chama o método certo
